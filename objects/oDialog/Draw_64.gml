@@ -3,9 +3,9 @@ var _dy = gui_h * 0.7;
 var _boxw = gui_w;
 var _boxh = gui_h - _dy;
 
-draw_sprite_stretched(Sprite9, 0, _dx, _dy, _boxw, _boxh);
+draw_sprite_stretched(Spr_box, 0, _dx, _dy, _boxw, _boxh);
 
-_dx += 16;
+_dx += 50;
 _dy += 16;
 
 draw_set_font(Font1);
@@ -38,7 +38,7 @@ if (_finished && option_count > 0)
             draw_sprite(Sprite11, 0, opt_x, opt_y);
         }
 
-        draw_sprite_stretched(Sprite9, 0, opt_x, opt_y - option_height / 2, option_width, option_height);
+        draw_sprite_stretched(Spr_options, 0, opt_x, opt_y - option_height / 2, option_width, option_height);
         draw_text(opt_x + option_text, opt_y, options[i].text);
     }
 
