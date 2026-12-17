@@ -28,7 +28,7 @@
     {"$GMImageLayer":"","%Name":"6264845b-5958-4f15-ac39-da7e7202bf90","blendMode":0,"displayName":"Layer 5","isLocked":false,"name":"6264845b-5958-4f15-ac39-da7e7202bf90","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"907372fe-c667-44c0-a9d7-3ee5f7c8a3e6","blendMode":0,"displayName":"Layer 4","isLocked":true,"name":"907372fe-c667-44c0-a9d7-3ee5f7c8a3e6","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"28ee7f43-9118-4d70-a9d3-e7127b82cfc2","blendMode":0,"displayName":"Layer 3","isLocked":true,"name":"28ee7f43-9118-4d70-a9d3-e7127b82cfc2","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
-    {"$GMImageLayer":"","%Name":"615c7242-ef9e-4db5-9a61-06ff25a8005e","blendMode":0,"displayName":"Layer 1","isLocked":true,"name":"615c7242-ef9e-4db5-9a61-06ff25a8005e","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"615c7242-ef9e-4db5-9a61-06ff25a8005e","blendMode":0,"displayName":"Layer 1","isLocked":true,"name":"615c7242-ef9e-4db5-9a61-06ff25a8005e","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
     {"$GMImageLayer":"","%Name":"3e15db25-8d35-4193-b236-6f3a280fe6f3","blendMode":0,"displayName":"Layer 2","isLocked":true,"name":"3e15db25-8d35-4193-b236-6f3a280fe6f3","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"Spr_box",

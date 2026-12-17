@@ -7,7 +7,8 @@
   "inheritLayers":false,
   "instanceCreationOrder":[
     {"name":"inst_5C88B862","path":"rooms/Room8/Room8.yy",},
-    {"name":"inst_49E4BFDE","path":"rooms/Room8/Room8.yy",},
+    {"name":"inst_275D438","path":"rooms/Room8/Room8.yy",},
+    {"name":"inst_3D0CD6DA","path":"rooms/Room8/Room8.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -15,7 +16,8 @@
         {"$GMRInstance":"v4","%Name":"inst_5C88B862","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5C88B862","objectId":{"name":"oNPC2","path":"objects/oNPC2/oNPC2.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"oNPC2","path":"objects/oNPC2/oNPC2.yy",},"propertyId":{"name":"dialog","path":"objects/oNPC2/oNPC2.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"global.friend_dialog",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":384.0,"y":-96.0,},
-        {"$GMRInstance":"v4","%Name":"inst_49E4BFDE","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_49E4BFDE","objectId":{"name":"change_room2","path":"objects/change_room2/change_room2.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1152.0,"y":160.0,},
+        {"$GMRInstance":"v4","%Name":"inst_275D438","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_275D438","objectId":{"name":"oBack3","path":"objects/oBack3/oBack3.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.7111111,"scaleY":2.0666666,"x":32.0,"y":32.0,},
+        {"$GMRInstance":"v4","%Name":"inst_3D0CD6DA","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3D0CD6DA","objectId":{"name":"change_room3","path":"objects/change_room3/change_room3.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1280.0,"y":32.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4290758604,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],

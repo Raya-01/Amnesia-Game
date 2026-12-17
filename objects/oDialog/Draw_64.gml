@@ -5,8 +5,8 @@ var _boxh = gui_h - _dy;
 
 draw_sprite_stretched(Spr_box, 0, _dx, _dy, _boxw, _boxh);
 
-_dx += 50;
-_dy += 16;
+_dx += 16
+_dy += 16
 
 draw_set_font(Font1);
 
@@ -29,8 +29,13 @@ if (_finished && option_count > 0)
 
     for (var i = 0; i < option_count; i++)
     {
+        var _opt_text = options[i].text;
+        var _opt_w = max(option_width, string_width(_opt_text) + option_text * 2)
+        
         var opt_x = option_x;
         var opt_y = option_y - (option_count - i - 1) * option_spacing;
+        
+        var _text_offset_x = option_text;
 
         if (i == current_option)
         {
@@ -38,8 +43,8 @@ if (_finished && option_count > 0)
             draw_sprite(Sprite11, 0, opt_x, opt_y);
         }
 
-        draw_sprite_stretched(Spr_options, 0, opt_x, opt_y - option_height / 2, option_width, option_height);
-        draw_text(opt_x + option_text, opt_y, options[i].text);
+        draw_sprite_stretched(Spr_options, 0, opt_x, opt_y - option_height / 2, _opt_w, option_height);
+        draw_text(opt_x + _text_offset_x, opt_y, _opt_text);
     }
 
     draw_set_valign(fa_top);

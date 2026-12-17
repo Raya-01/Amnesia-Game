@@ -9,7 +9,7 @@ if (current_message < 0) exit;
 var _cur = messages[current_message];
 var _str = _cur.msg;
 var _finished = (current_char >= string_length(_str));
-var confirm = keyboard_check_pressed(vk_space) || mouse_check_button_pressed(mb_left);
+var confirm = keyboard_check_pressed(vk_space) || mouse_check_button_pressed(mb_left) || keyboard_check_pressed(vk_enter)
 
 if (!_finished)
 {
@@ -58,9 +58,12 @@ else
             opt_x += option_selection_indent;
         }
 
+        var _opt_text = options[i].text;
+        var _opt_w = max(option_width, string_width(_opt_text) + option_text * 2)
+        
         var _left = opt_x;
         var _top = opt_y - option_height / 2;
-        var _right = opt_x + option_width;
+        var _right = opt_x + _opt_w;
         var _bottom = opt_y + option_height / 2;
 
         if (point_in_rectangle(_mx, _my, _left, _top, _right, _bottom)) 
@@ -128,7 +131,15 @@ else if (confirm)
         }
         else
         {
+            if(target_room !=-1 && room_exists(target_room))
+            { 
+            var _dest = target_room;
             instance_destroy();
+            room_goto(_dest);
+            }
+            else{
+            instance_destroy();    
+            }
         }
     }
     else
