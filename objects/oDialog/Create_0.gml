@@ -17,7 +17,7 @@ option_selection_indent = 24;
 option_width = 300;
 option_height = 40;
 option_text = 10;
-option_text_color = c_black;
+option_text_color = c_white;
 option_x = option_spacing;
 option_y = gui_h * 0.7 - option_height - option_spacing;
 

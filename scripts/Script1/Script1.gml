@@ -75,7 +75,7 @@ welcome_dialog = [
     name: "Doctor",
     msg: "Go home. Surround yourself with your own things. Familiar context is usually the safest way to help those memories surface."
 }, 
-]
+];
 
 friend_dialog = [
 {
@@ -92,4 +92,28 @@ friend_dialog = [
             { text: "I dont..whats in the box?", next_dialog: dialog_true }
         ] 
 },
-]    
+];
+dialog_hate = [
+    {
+        name: "You",
+        msg: "This mug is a shit!"
+    }
+];
+
+dialog_like = [
+    {
+        name: "You",
+        msg: "I love this mug!"
+    }
+];
+
+mug1_dialog = [
+{
+        name: "You",
+        msg: "What do you think of the object?",
+        options: [
+            { text: "I like it.", next_dialog: dialog_like },
+            { text: "I don't like it.", next_dialog: dialog_hate }
+        ] 
+},
+]  
